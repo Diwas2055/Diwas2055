@@ -105,11 +105,11 @@ No-code AI research assistant builder — deploy custom assistants in under 5 mi
 ### Latest Blog Posts
 
 <!-- BLOG-POSTS:START -->
+- [Code Mode Doesn’t Replace MCP. It Replaces How We Call It.](https://medium.com/@diwasb54/code-mode-doesnt-replace-mcp-it-replaces-how-we-call-it-2e2610dc2d1a?source=rss-e0d9c46854c5------2) (Nov 24, 2026)
 - [Stop Opening Firewall Ports and Pasting .env Files](https://medium.com/@diwasb54/stop-opening-firewall-ports-and-pasting-env-files-85dd1189d98e?source=rss-e0d9c46854c5------2) (Nov 17, 2026)
 - [Transaction Outbox Pattern: Reliable Messaging in Distributed Systems with FastAPI, SQLAlchemy &amp;…](https://medium.com/@diwasb54/transaction-outbox-pattern-reliable-messaging-in-distributed-systems-with-fastapi-sqlalchemy-8469544782d5?source=rss-e0d9c46854c5------2) (Aug 19, 2026)
 - [Loop Engineering vs Graph Engineering: Why Every AI Engineer Should Learn Them in 2026](https://medium.com/@diwasb54/loop-engineering-vs-graph-engineering-why-every-ai-engineer-should-learn-them-in-2026-f04f066636c4?source=rss-e0d9c46854c5------2) (Aug 3, 2026)
-- [Building Reliable Background Workflows with Temporal and FastAPI: A Step-by-Step Guide](https://medium.com/@diwasb54/building-reliable-background-workflows-with-temporal-and-fastapi-a-step-by-step-guide-48e86121310e?source=rss-e0d9c46854c5------2) (Apr 1, 2026)
-- [Build AI Apps on the Edge: A Step-by-Step Guide to Cloudflare Workers AI with Python &amp; GLM-4.7-Flash](https://medium.com/@diwasb54/build-ai-apps-on-the-edge-a-step-by-step-guide-to-cloudflare-workers-ai-with-python-glm-4-7-flash-fd0dda3aa012?source=rss-e0d9c46854c5------2) (Mar 31, 2026)<!-- BLOG-POSTS:END -->
+- [Building Reliable Background Workflows with Temporal and FastAPI: A Step-by-Step Guide](https://medium.com/@diwasb54/building-reliable-background-workflows-with-temporal-and-fastapi-a-step-by-step-guide-48e86121310e?source=rss-e0d9c46854c5------2) (Apr 1, 2026)<!-- BLOG-POSTS:END -->
 
 *— Automatically updated via GitHub Actions from Medium*
 
